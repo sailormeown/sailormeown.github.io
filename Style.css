@@ -1,0 +1,197 @@
+@font-face {
+    font-family: "MyLocalFont";
+    src: url("fonts/Angelwish.ttf") format("truetype");
+}
+
+@font-face {
+    font-family: "BodyFont";
+    src: url("fonts/Neuropol.otf") format("opentype");
+}
+
+body {
+    font-family: "BodyFont", sans-serif;
+    background: linear-gradient(to bottom, #5f0334, #e30565, #782c54);
+    text-align: center;
+    color: white;
+    min-height: 100vh;
+}
+
+h1 {
+    font-family: "MyLocalFont";
+    font-size: 200px;
+    margin-top: 100px;
+    margin-bottom: 20px;
+    color: #000000;
+    text-rendering: geometricPrecision;
+    -webkit-font-smoothing: antialiased;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    line-height: 0.9;
+}
+
+h1 img {
+    width: clamp(200px, 12vw, 160px);
+    height: auto;
+    margin: 0px 0;
+}
+
+nav {
+    font-family: "MyLocalFont";
+    font-size: 30px;
+    display: flex;
+    justify-content: center;
+    gap: 100px;
+    margin-bottom: 0;
+    color: #000000;
+}
+
+nav a,
+nav a:visited {
+    color: #000000;
+}
+
+/* works page styling starts here */
+
+h3 {
+    font-family: "MyLocalFont";
+    font-size: 80px;
+    color: #000000;
+}
+
+h2 {
+    font-family: "BodyFont";
+    font-size: 20px;
+    color: #ff8fc5;
+}
+
+.home-links {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+    max-width: 1000px;
+    margin: 32px auto;
+    padding: 0 24px;
+}
+
+.home-links a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.home-links img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 1;
+    object-fit: cover;
+}
+
+.works-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 24px 32px;
+}
+
+.work img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 1;
+    height: auto;
+    object-fit: cover;
+}
+
+.bookshelf-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 24px 32px;
+}
+
+.bookshelf-grid img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.book-recs-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 24px 32px;
+}
+
+.book-recs-grid img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.film-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 0 24px 32px;
+}
+
+.film-grid > a {
+    display: block;
+    aspect-ratio: 1;
+}
+
+.film-grid img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.video-embed {
+    position: relative;
+    width: min(80%, 720px);
+    aspect-ratio: 16 / 9;
+    margin: 0 auto 32px;
+}
+
+.video-embed iframe {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+@media (max-width: 800px) {
+    .home-links {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .works-grid,
+    .bookshelf-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 520px) {
+    .home-links {
+        grid-template-columns: 1fr;
+    }
+
+    .book-recs-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .works-grid,
+    .bookshelf-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
